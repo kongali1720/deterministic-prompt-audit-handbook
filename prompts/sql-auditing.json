@@ -1,0 +1,16 @@
+[
+{
+"id": "SQL-01",
+"category": "sql-auditing",
+"title": "Execution Plan Analysis",
+"prompt": "Analyze EXPLAIN output on [MariaDB/MySQL] for [SQL query]. Identify full scans, filesort, and optimal composite indexes.",
+"output_rules": "Return bottleneck summary and CREATE INDEX DDL."
+},
+{
+"id": "SQL-02",
+"category": "sql-auditing",
+"title": "Ledger Reconciliation Query",
+"prompt": "Write SQL to reconcile debit, credit, and variance per period [YYYY-MM] between [header] and [detail] tables with anomaly flags.",
+"output_rules": "Return executable MariaDB SQL and exception triage steps."
+}
+]

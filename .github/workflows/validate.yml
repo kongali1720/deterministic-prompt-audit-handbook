@@ -1,0 +1,28 @@
+name: Validate Prompt Catalogs
+
+on:
+push:
+branches: [ main ]
+pull_request:
+branches: [ main ]
+
+jobs:
+validate:
+runs-on: ubuntu-latest
+steps:
+- uses: actions/checkout@v4
+- uses: actions/setup-python@v5
+with:
+python-version: '3.12'
+- name: Validate JSON Catalogs
+run: |
+python3 - <<'PY'
+import json, glob
+for path in sorted(glob.glob("prompts/*.json")):
+data = json.load(open(path, encoding="utf-8"))
+assert isinstance(data, list) and len(data) > 0, f"Invalid catalog: {path}"
+for item in data:
+for key in ("id", "category", "title", "prompt", "output_rules"):
+assert key in item and item[key], f"Missing {key} in {path}"
+print("Validation passed.")
+PY

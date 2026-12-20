@@ -1,0 +1,23 @@
+[
+{
+"id": "BE-01",
+"category": "backend",
+"title": "Endpoint & Validation Audit",
+"prompt": "Audit handler [METHOD /path] in [Node.js/framework]. Identify input validation gaps, HTTP status mismatches, race conditions, and stack trace leaks.",
+"output_rules": "Return a prioritized findings table and minimal unified patch."
+},
+{
+"id": "BE-02",
+"category": "backend",
+"title": "Idempotency Key Design",
+"prompt": "Design an idempotency mechanism for mutating API [endpoint] using Redis/DB including key schema, TTL, and 409 conflict handling.",
+"output_rules": "Return architecture steps and middleware example."
+},
+{
+"id": "BE-03",
+"category": "backend",
+"title": "Transaction & Rollback Refactor",
+"prompt": "Refactor [function_name] so multi-step mutations execute atomically with proper isolation, safe rollback, and correlation logs.",
+"output_rules": "Return refactored code and failure-mode checklist."
+}
+]

@@ -1,0 +1,16 @@
+[
+{
+"id": "FIN-01",
+"category": "financial-close",
+"title": "Intercompany Elimination",
+"prompt": "Build elimination journal entries and consolidation workpaper for intercompany transactions: [summary], noting FX or unrealized markup.",
+"output_rules": "Return balanced Debit/Credit table with post-elimination verification."
+},
+{
+"id": "FIN-02",
+"category": "financial-close",
+"title": "Trial Balance Reconciliation",
+"prompt": "Inspect Trial Balance: [data]. Identify out-of-balance accounts, abnormal balances, and suspense items needing pre-close clearance.",
+"output_rules": "Return findings table sorted by materiality."
+}
+]

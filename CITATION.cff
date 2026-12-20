@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this handbook, please cite it as below."
+title: "Deterministic Prompt Audit Handbook"
+version: 1.0.0
+date-released: 2026-12-21
+authors:
+
+alias: "kongali1720"
+repository-code: "https://github.com/kongali1720/deterministic-prompt-audit-handbook"
+license: MIT
