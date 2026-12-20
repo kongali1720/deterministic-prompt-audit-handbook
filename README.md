@@ -676,3 +676,29 @@ Validate the fixtures locally:
 ```bash
 python3 scripts/validate_evaluations.py
 python3 -m unittest discover -s tests -v
+
+---
+
+## External Review & Versioned Release
+
+The project now provides a structured process for independent technical
+review and release readiness.
+
+### Independent review resources
+
+- [External Review Guide](docs/review/EXTERNAL-REVIEW-GUIDE.md)
+- [Reviewer Checklist](docs/review/REVIEW-CHECKLIST.md)
+- [Review Record Template](docs/review/REVIEW-RECORD-TEMPLATE.md)
+- [Reviewer Invitation](docs/review/REVIEW-INVITATION.md)
+
+### Release resources
+
+- [Release Checklist](docs/release/RELEASE-CHECKLIST.md)
+- [v1.0.0 Release Notes Draft](docs/release/RELEASE-NOTES-v1.0.0-DRAFT.md)
+
+External review is not considered complete until independent reviewers
+submit documented findings. The project does not claim independent
+validation, production accuracy, or benchmark superiority without evidence.
+
+The v1.0.0 release must not be published until the mandatory release
+checklist has been satisfied.

@@ -188,3 +188,36 @@ Check whitespace:
     git diff --check
 
 A contribution is ready for review when applicable validation passes and its limitations are documented.
+
+## 13. Independent Review and Release Readiness
+
+The project welcomes independent technical review.
+
+Reviewers should begin with:
+
+- `docs/review/EXTERNAL-REVIEW-GUIDE.md`
+- `docs/review/REVIEW-CHECKLIST.md`
+- `docs/review/REVIEW-RECORD-TEMPLATE.md`
+
+Please disclose relevant conflicts of interest and provide reproducible
+evidence for material findings. Reviewers may focus on one technical domain.
+
+A review must not be represented as independent if it was performed only
+by the project author or maintainer.
+
+## 14. Versioned Release Policy
+
+A versioned release requires:
+
+- Passing catalog and evaluation validation.
+- Passing automated tests and required CI checks.
+- Accurate release notes and changelog.
+- Completed independent review appropriate to the release scope.
+- Documented disposition of material findings.
+- No unresolved blocking findings.
+- An approved release commit and corresponding version tag.
+
+See `docs/release/RELEASE-CHECKLIST.md`.
+
+The existence of a version badge, branch, or local version string does not
+establish that a GitHub Release has been published.

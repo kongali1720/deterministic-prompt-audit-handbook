@@ -1,0 +1,72 @@
+name: External technical review
+description: Submit an independent review of prompts, examples, or evaluation methodology.
+title: "[External Review]: "
+labels:
+  - review
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please review the External Review Guide before submitting.
+        Do not include confidential information or private contact details.
+  - type: input
+    id: reviewer
+    attributes:
+      label: Reviewer name or public handle
+      description: Optional. Provide only information you consent to publish.
+  - type: input
+    id: domain
+    attributes:
+      label: Review domain
+      placeholder: Backend, SQL, financial consolidation, security, evaluation
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Commit SHA reviewed
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Review scope
+      description: List the prompts, files, examples, or methods reviewed.
+    validations:
+      required: true
+  - type: textarea
+    id: methodology
+    attributes:
+      label: Review methodology
+      description: Explain what you inspected and which validation commands you ran.
+    validations:
+      required: true
+  - type: textarea
+    id: findings
+    attributes:
+      label: Findings
+      description: Include severity, file path, evidence, and recommended remediation.
+    validations:
+      required: true
+  - type: dropdown
+    id: recommendation
+    attributes:
+      label: Overall recommendation
+      options:
+        - Accepted
+        - Accepted with follow-up
+        - Changes requested
+        - Inconclusive
+    validations:
+      required: true
+  - type: checkboxes
+    id: declarations
+    attributes:
+      label: Declarations
+      options:
+        - label: I have disclosed relevant conflicts of interest.
+          required: true
+        - label: I have not included confidential or personal information without authorization.
+          required: true
+        - label: I understand that this review is not a certification or guarantee.
+          required: true
