@@ -21,3 +21,13 @@ All notable project changes are documented here.
 ## [1.0.0]
 
 Initial deterministic prompt audit handbook release.
+
+### Phase 4 - Review and Release Readiness
+
+- Added independent external review guide and reviewer checklist.
+- Added a reusable external review record template.
+- Added an external review GitHub Issue form.
+- Added reviewer invitation material.
+- Added versioned release checklist.
+- Added v1.0.0 release notes draft.
+- Clarified that external review and release publication require actual evidence.
