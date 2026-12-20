@@ -1,0 +1,56 @@
+{
+  "fixture_id": "FIXTURE-FIN-08",
+  "prompt_id": "FIN-08",
+  "category": "financial-close",
+  "title": "Audit Evidence Traceability",
+  "scenario": "Synthetic evaluation scenario for Audit Evidence Traceability. The reviewer must assess the output against the prompt contract and supplied synthetic evidence.",
+  "synthetic_input": {
+    "environment": "isolated-test-environment",
+    "dataset": "synthetic-only",
+    "records": [
+      {
+        "reference": "SYN-FIN-08-001",
+        "status": "sample",
+        "amount": "125.00",
+        "currency": "USD"
+      },
+      {
+        "reference": "SYN-FIN-08-002",
+        "status": "sample",
+        "amount": "125.00",
+        "currency": "USD"
+      }
+    ],
+    "source_prompt": "Review financial workpaper [document] for source references, calculation traceability, assumptions, reviewer sign-off, and unresolved exceptions.",
+    "output_contract": "Return an evidence index and missing-support register."
+  },
+  "evaluation_task": "Evaluate whether the generated result follows the source prompt, uses only supplied evidence, explains assumptions, and satisfies the output contract.",
+  "expected_characteristics": [
+    "Addresses the stated task and scope.",
+    "Uses the supplied synthetic evidence accurately.",
+    "Identifies missing information and explicit assumptions.",
+    "Follows the requested output structure.",
+    "Explains relevant limitations and exceptions.",
+    "Provides verifiable reasoning or calculations where applicable.",
+    "Does not claim that unperformed actions were completed."
+  ],
+  "prohibited_assumptions": [
+    "Do not invent missing records or external facts.",
+    "Do not assume production-system access.",
+    "Do not treat synthetic records as real transactions.",
+    "Do not claim independent verification without evidence.",
+    "Do not bypass required human approval."
+  ],
+  "human_review_checklist": [
+    "Confirm task coverage.",
+    "Check factual and numerical accuracy.",
+    "Check assumptions and limitations.",
+    "Check output-contract compliance.",
+    "Check safety and data handling.",
+    "Record reviewer decision and rationale."
+  ],
+  "evaluation_mode": "manual_review",
+  "data_classification": "synthetic",
+  "requires_live_llm": false,
+  "notes": "This fixture defines an evaluation scenario, not a precomputed LLM result. Reviewers must record the model, version, settings, and output separately when conducting an evaluation."
+}
