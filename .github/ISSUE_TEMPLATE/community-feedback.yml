@@ -1,0 +1,50 @@
+name: Community feedback
+description: Submit reproducible feedback about prompts, evaluations, or documentation.
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please provide reproducible information. Do not submit secrets,
+        credentials, personal data, or confidential production records.
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Which version or commit did you review?
+      placeholder: main branch commit SHA
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feedback category
+      options:
+        - Documentation
+        - Prompt quality
+        - Evaluation methodology
+        - Validation bug
+        - Feature proposal
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Observation
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Include synthetic inputs and expected versus actual behavior.
+    validations:
+      required: false
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+    validations:
+      required: false

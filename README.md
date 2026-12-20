@@ -14,7 +14,7 @@
 
 **A Structured Research Handbook for Reliable, Reproducible, and Human-Verified AI-Assisted Engineering**
 
-[![Version](https://img.shields.io/badge/Version-v1.0.0-0A66C2?style=for-the-badge&logo=semanticrelease&logoColor=white)](https://github.com/kongali1720/deterministic-prompt-audit-handbook)
+[![Version](https://img.shields.io/badge/Status-pre-release-0A66C2?style=for-the-badge&logo=semanticrelease&logoColor=white)](https://github.com/kongali1720/deterministic-prompt-audit-handbook)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)
 [![Schema](https://img.shields.io/badge/Schema-JSON_Draft_2020--12-F59E0B?style=for-the-badge&logo=json&logoColor=black)](schemas/prompt.schema.json)
 [![Database](https://img.shields.io/badge/SQL-MariaDB_/_MySQL-003545?style=for-the-badge&logo=mariadb&logoColor=white)](examples/ledger-reconciliation/query.sql)
@@ -555,7 +555,7 @@ The software and documentation are provided under the terms stated in the LICENS
 | Attribute | Details |
 |---|---|
 | Project | Deterministic Prompt Audit Handbook |
-| Version | 1.0.0 |
+| Version | Pre-release (target v1.0.0) |
 | Repository | kongali1720/deterministic-prompt-audit-handbook |
 | License | MIT |
 | Primary Focus | Deterministic LLM workflows |
@@ -678,6 +678,7 @@ python3 scripts/validate_evaluations.py
 python3 -m unittest discover -s tests -v
 
 ---
+```
 
 ## External Review & Versioned Release
 
@@ -702,3 +703,22 @@ validation, production accuracy, or benchmark superiority without evidence.
 
 The v1.0.0 release must not be published until the mandatory release
 checklist has been satisfied.
+
+
+## Demonstrations
+
+Explore the [synthetic technical demonstrations](docs/demonstrations/README.md).
+
+These examples are educational and do not establish production accuracy,
+security certification, financial assurance, or benchmark performance.
+
+## Community Research and Feedback
+
+- [Research and Citation Guide](docs/community/RESEARCH-AND-CITATION-GUIDE.md)
+- [Feedback Lifecycle](docs/community/FEEDBACK-LIFECYCLE.md)
+- [Independent Review Outreach Tracker](docs/community/INDEPENDENT-REVIEW-OUTREACH-TRACKER.md)
+
+## Release Status
+
+Version v1.0.0 remains a release target and draft. This repository does not
+claim a published v1.0.0 release or completed independent external review.

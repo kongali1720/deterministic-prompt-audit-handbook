@@ -60,3 +60,19 @@ release publication are pending real-world completion.
 
 Roadmap items are intentions, not guarantees or release commitments.
 Completed documentation does not imply external review or release approval.
+
+
+## Phase 5 — Ecosystem Growth
+
+- [x] Publish reproducible synthetic technical demonstrations.
+- [x] Add research and citation guidance.
+- [x] Document transparent community feedback lifecycle.
+- [x] Prepare independent-review outreach tracking.
+- [ ] Obtain genuine independent research and citations.
+- [ ] Complete independent external review.
+- [ ] Improve prompts using documented community feedback.
+- [ ] Expand domain coverage when evidence supports it.
+
+Documentation tasks above are marked complete only as repository
+artifacts. They do not imply completed external reviews, citations,
+or community feedback.

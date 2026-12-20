@@ -5,6 +5,12 @@ All notable project changes are documented here.
 ## [Unreleased]
 
 ### Added
+- Synthetic technical demonstrations and validation.
+- Community research, citation, and feedback guidance.
+- Independent-review outreach tracking documentation.
+
+
+### Added
 - Expanded deterministic prompt catalog to 25 entries.
 - JSON Schema Draft 2020-12 validation.
 - Automated unit tests.
@@ -18,7 +24,7 @@ All notable project changes are documented here.
 - Added intercompany elimination workpaper.
 - Repaired Citation File Format author metadata.
 
-## [1.0.0]
+## [v1.0.0 Draft — not released]
 
 Initial deterministic prompt audit handbook release.
 
