@@ -1,16 +1,45 @@
 {
-"$schema": "https://json-schema.org/draft/2020-12/schema",
-"title": "Prompt Catalog Entry List",
-"type": "array",
-"items": {
-"type": "object",
-"required": ["id", "category", "title", "prompt", "output_rules"],
-"properties": {
-"id": { "type": "string", "pattern": "^[A-Z]+-[0-9]{2}$" },
-"category": { "type": "string" },
-"title": { "type": "string" },
-"prompt": { "type": "string" },
-"output_rules": { "type": "string" }
-}
-}
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/kongali1720/deterministic-prompt-audit-handbook/blob/main/schemas/prompt.schema.json",
+  "title": "Deterministic Prompt Catalog",
+  "description": "Validated prompt catalog entries for the handbook.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "category",
+      "title",
+      "prompt",
+      "output_rules"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^(BE|SQL|FIN)-[0-9]{2}$"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "backend",
+          "sql-auditing",
+          "financial-close"
+        ]
+      },
+      "title": {
+        "type": "string",
+        "minLength": 5
+      },
+      "prompt": {
+        "type": "string",
+        "minLength": 20
+      },
+      "output_rules": {
+        "type": "string",
+        "minLength": 10
+      }
+    }
+  }
 }

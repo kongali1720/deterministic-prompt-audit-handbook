@@ -165,3 +165,26 @@ Do not submit third-party content without appropriate authorization or license c
 All contributors are expected to follow CODE_OF_CONDUCT.md.
 
 Thank you for helping improve reliable, reproducible, and secure AI-assisted engineering.
+
+
+## 11. Local Quality Gate
+
+Install development dependencies:
+
+    python3 -m venv .venv
+    source .venv/bin/activate
+    python -m pip install -r requirements-dev.txt
+
+Validate all catalogs:
+
+    python scripts/validate_catalogs.py
+
+Run automated tests:
+
+    python -m unittest discover -s tests -v
+
+Check whitespace:
+
+    git diff --check
+
+A contribution is ready for review when applicable validation passes and its limitations are documented.

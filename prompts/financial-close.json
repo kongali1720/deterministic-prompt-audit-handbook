@@ -1,16 +1,58 @@
 [
-{
-"id": "FIN-01",
-"category": "financial-close",
-"title": "Intercompany Elimination",
-"prompt": "Build elimination journal entries and consolidation workpaper for intercompany transactions: [summary], noting FX or unrealized markup.",
-"output_rules": "Return balanced Debit/Credit table with post-elimination verification."
-},
-{
-"id": "FIN-02",
-"category": "financial-close",
-"title": "Trial Balance Reconciliation",
-"prompt": "Inspect Trial Balance: [data]. Identify out-of-balance accounts, abnormal balances, and suspense items needing pre-close clearance.",
-"output_rules": "Return findings table sorted by materiality."
-}
+  {
+    "id": "FIN-01",
+    "category": "financial-close",
+    "title": "Intercompany Elimination",
+    "prompt": "Build draft elimination journal entries and consolidation workpaper for [intercompany transactions], identifying FX or unrealized markup.",
+    "output_rules": "Return balanced debit/credit workpaper and post-elimination checks. Require qualified human approval."
+  },
+  {
+    "id": "FIN-02",
+    "category": "financial-close",
+    "title": "Trial Balance Reconciliation",
+    "prompt": "Inspect trial balance [data]. Identify out-of-balance accounts, abnormal balances, and suspense items requiring review.",
+    "output_rules": "Return findings sorted by materiality with supporting calculations."
+  },
+  {
+    "id": "FIN-03",
+    "category": "financial-close",
+    "title": "Foreign Currency Translation Review",
+    "prompt": "Analyze [entity balances] using supplied exchange-rate assumptions and reporting currency [currency].",
+    "output_rules": "Return translation schedule, assumptions, and reconciliation exceptions. Do not invent exchange rates."
+  },
+  {
+    "id": "FIN-04",
+    "category": "financial-close",
+    "title": "Period Cutoff Review",
+    "prompt": "Review transactions around reporting cutoff [date] for incorrect accounting periods, missing accruals, and timing anomalies.",
+    "output_rules": "Return exception register with evidence and proposed review procedures."
+  },
+  {
+    "id": "FIN-05",
+    "category": "financial-close",
+    "title": "Cash & Bank Reconciliation",
+    "prompt": "Compare bank statement [data] with cash ledger [data]. Identify unmatched deposits, payments, duplicates, and timing differences.",
+    "output_rules": "Return matching results, outstanding items, and reconciliation totals."
+  },
+  {
+    "id": "FIN-06",
+    "category": "financial-close",
+    "title": "Consolidation Completeness",
+    "prompt": "Review consolidation inputs for missing entities, reporting periods, account mappings, and inconsistent submission status.",
+    "output_rules": "Return completeness matrix and unresolved dependencies."
+  },
+  {
+    "id": "FIN-07",
+    "category": "financial-close",
+    "title": "Journal Entry Anomaly Review",
+    "prompt": "Analyze journal entries [data] for unusual amounts, duplicate references, unexpected posting patterns, and unusual account combinations.",
+    "output_rules": "Return risk-ranked anomalies with explainable detection criteria."
+  },
+  {
+    "id": "FIN-08",
+    "category": "financial-close",
+    "title": "Audit Evidence Traceability",
+    "prompt": "Review financial workpaper [document] for source references, calculation traceability, assumptions, reviewer sign-off, and unresolved exceptions.",
+    "output_rules": "Return an evidence index and missing-support register."
+  }
 ]

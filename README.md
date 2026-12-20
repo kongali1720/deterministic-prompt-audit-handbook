@@ -20,7 +20,7 @@
 [![Database](https://img.shields.io/badge/SQL-MariaDB_/_MySQL-003545?style=for-the-badge&logo=mariadb&logoColor=white)](examples/ledger-reconciliation/query.sql)
 [![Node.js](https://img.shields.io/badge/Node.js-22.x-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](prompts/backend.json)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](.github/workflows/validate.yml)
-[![CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](.github/workflows/validate.yml)
+[![Validate Prompt Catalogs](https://github.com/kongali1720/deterministic-prompt-audit-handbook/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/kongali1720/deterministic-prompt-audit-handbook/actions/workflows/validate.yml)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kongali1720/deterministic-prompt-audit-handbook/pulls)
 
 [Overview](#-overview) · [Architecture](#-framework-architecture) · [Prompt Catalog](#-prompt-catalog) · [Validation](#-quick-start--validation) · [Security](#-security--governance) · [Contributing](#-contributing)
@@ -51,6 +51,9 @@
 - [Citation](#-citation)
 - [Acknowledgements](#-acknowledgements)
 - [Support the Project](#-support-the-project)
+- [Open-Source Contribution & Quality Gates](#open-source-contribution--quality-gates)
+- [Community Workflow](#community-workflow)
+
 
 ---
 
@@ -561,6 +564,65 @@ The software and documentation are provided under the terms stated in the LICENS
 | Prompt Format | JSON |
 | Schema Standard | JSON Schema Draft 2020-12 |
 | Maintainer | KONGALI1720 |
+
+
+## Open-Source Contribution & Quality Gates
+
+The project maintains three validated prompt catalogs containing **25 deterministic prompts**:
+
+| Catalog | Entries |
+|---|---:|
+| Backend Engineering | 9 |
+| SQL and Database Auditing | 8 |
+| Financial Close and Consolidation | 8 |
+| **Total** | **25** |
+
+### Local validation
+
+Install development dependencies:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-dev.txt
+```
+
+Run validation:
+
+```bash
+python scripts/validate_catalogs.py
+python -m unittest discover -s tests -v
+```
+
+GitHub Actions runs these checks for pushes and pull requests targeting the main branch.
+
+### Contribution resources
+
+- [Contribution Guidelines](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Support](SUPPORT.md)
+- [Changelog](CHANGELOG.md)
+- [Project Roadmap](docs/roadmap/ROADMAP.md)
+- [Research Methodology](paper/methodology.md)
+
+## Community Workflow
+
+We welcome focused, technically justified contributions.
+
+1. Open or select an issue.
+2. Discuss substantial changes before implementation.
+3. Create a focused feature or fix branch.
+4. Add tests and documentation.
+5. Run local validation.
+6. Submit a pull request.
+7. Address review feedback.
+8. Merge only after appropriate review and passing checks.
+
+Contributions must be original or properly attributed, reproducible where practical, and free of secrets or confidential data.
+
+The project values technical merit, respectful review, transparent limitations, and sustainable community participation.
+
 
 ---
 

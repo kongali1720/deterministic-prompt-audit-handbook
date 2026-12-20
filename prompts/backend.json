@@ -1,23 +1,65 @@
 [
-{
-"id": "BE-01",
-"category": "backend",
-"title": "Endpoint & Validation Audit",
-"prompt": "Audit handler [METHOD /path] in [Node.js/framework]. Identify input validation gaps, HTTP status mismatches, race conditions, and stack trace leaks.",
-"output_rules": "Return a prioritized findings table and minimal unified patch."
-},
-{
-"id": "BE-02",
-"category": "backend",
-"title": "Idempotency Key Design",
-"prompt": "Design an idempotency mechanism for mutating API [endpoint] using Redis/DB including key schema, TTL, and 409 conflict handling.",
-"output_rules": "Return architecture steps and middleware example."
-},
-{
-"id": "BE-03",
-"category": "backend",
-"title": "Transaction & Rollback Refactor",
-"prompt": "Refactor [function_name] so multi-step mutations execute atomically with proper isolation, safe rollback, and correlation logs.",
-"output_rules": "Return refactored code and failure-mode checklist."
-}
+  {
+    "id": "BE-01",
+    "category": "backend",
+    "title": "Endpoint & Validation Audit",
+    "prompt": "Audit handler [METHOD /path] in [Node.js/framework]. Identify input validation gaps, HTTP status mismatches, race conditions, and stack trace leaks.",
+    "output_rules": "Return prioritized findings and a minimal unified patch."
+  },
+  {
+    "id": "BE-02",
+    "category": "backend",
+    "title": "Idempotency Key Design",
+    "prompt": "Design an idempotency mechanism for mutating API [endpoint] using Redis or a database, including key schema, TTL, and conflict handling.",
+    "output_rules": "Return architecture steps, storage model, middleware example, and failure cases."
+  },
+  {
+    "id": "BE-03",
+    "category": "backend",
+    "title": "Transaction & Rollback Refactor",
+    "prompt": "Refactor [function_name] so multi-step mutations execute atomically with appropriate isolation, safe rollback, and correlation logs.",
+    "output_rules": "Return refactored code and a failure-mode checklist."
+  },
+  {
+    "id": "BE-04",
+    "category": "backend",
+    "title": "Authentication & Authorization Boundary",
+    "prompt": "Review [route/module] for authentication, authorization, tenant isolation, role checks, and privilege escalation risks.",
+    "output_rules": "Return findings with severity, evidence, remediation, and regression tests."
+  },
+  {
+    "id": "BE-05",
+    "category": "backend",
+    "title": "Error Handling & Information Leakage",
+    "prompt": "Audit [service] error handling for exposed stack traces, sensitive messages, inconsistent status codes, and unsafe retries.",
+    "output_rules": "Return an error taxonomy, safe response examples, and test cases."
+  },
+  {
+    "id": "BE-06",
+    "category": "backend",
+    "title": "Dependency & Configuration Review",
+    "prompt": "Review [manifest/configuration] for outdated dependencies, insecure defaults, exposed secrets, and environment inconsistencies.",
+    "output_rules": "Return a prioritized remediation list and reproducible verification commands."
+  },
+  {
+    "id": "BE-07",
+    "category": "backend",
+    "title": "API Contract Compatibility",
+    "prompt": "Compare API contract [old version] with [new version]. Identify breaking changes, schema drift, optionality changes, and compatibility risks.",
+    "output_rules": "Return a compatibility matrix and migration plan."
+  },
+  {
+    "id": "BE-08",
+    "category": "backend",
+    "title": "Observability & Trace Correlation",
+    "prompt": "Review [service] logging and tracing for request correlation, structured events, PII leakage, missing metrics, and diagnostic gaps.",
+    "output_rules": "Return instrumentation recommendations and safe example events."
+  },
+  {
+    "id": "BE-09",
+    "category": "backend",
+    "title": "Serialization & Data Boundary Audit",
+    "prompt": "Review serialization and deserialization of [data model] for type confusion, unsafe coercion, mass assignment, and precision loss.",
+    "output_rules": "Return identified risks, validated data contracts, and tests."
+  }
 ]
