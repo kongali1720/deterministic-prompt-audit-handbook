@@ -1,5 +1,5 @@
-<p align="center">
-<img src="https://raw.githubusercontent.com/kongali1720/KongWallet-Payment-Gateway-API/main/kop_surat.jpg" width="100%">
+ <p align="center">
+  <img src="https://raw.githubusercontent.com/kongali1720/KongWallet-Payment-Gateway-API/main/kop_surat.jpg" width="100%" alt="KONGALI1720 Official Letterhead">
 </p>
 
 <p align="center">
@@ -8,12 +8,14 @@
 
 <div align="center">
 
-# Deterministic Prompt Audit Handbook
+# DETERMINISTIC PROMPT AUDIT HANDBOOK
 
-**Auditable LLM Workflows for Backend Engineering, SQL/MariaDB Auditing, and Financial Consolidation**
+### Auditable LLM Workflows for Backend Engineering, SQL/MariaDB Auditing, and Financial Consolidation
+
+**A Structured Research Handbook for Reliable, Reproducible, and Human-Verified AI-Assisted Engineering**
 
 [![Version](https://img.shields.io/badge/Version-v1.0.0-0A66C2?style=for-the-badge&logo=semanticrelease&logoColor=white)](https://github.com/kongali1720/deterministic-prompt-audit-handbook)
-[![License: MIT](https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)
 [![Schema](https://img.shields.io/badge/Schema-JSON_Draft_2020--12-F59E0B?style=for-the-badge&logo=json&logoColor=black)](schemas/prompt.schema.json)
 [![Database](https://img.shields.io/badge/SQL-MariaDB_/_MySQL-003545?style=for-the-badge&logo=mariadb&logoColor=white)](examples/ledger-reconciliation/query.sql)
 [![Node.js](https://img.shields.io/badge/Node.js-22.x-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](prompts/backend.json)
@@ -21,89 +23,326 @@
 [![CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](.github/workflows/validate.yml)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kongali1720/deterministic-prompt-audit-handbook/pulls)
 
+**BUILD · SECURE · ANALYZE · INNOVATE**
+
 </div>
 
 ---
 
-## Overview
+## 01. Project Overview
 
-A reproducible technical paper and versioned catalog of **25 core deterministic prompts**, SQL reconciliation fixtures, and intercompany elimination workpapers designed with **human-in-the-loop controls**.
+The **Deterministic Prompt Audit Handbook** is an open-source technical research and engineering reference designed to establish structured, reproducible, and auditable workflows for Large Language Model (LLM)-assisted engineering operations.
 
-Rather than collecting generic, unverified prompt lists, this handbook enforces:
-1. **Explicit Role & System Context** — domain boundaries, database engine, and runtime assumptions.
-2. **Structured Input Contracts** — sanitized variables and bounded raw inputs.
-3. **Deterministic Output Rules** — Markdown tables, JSON schemas, SQL queries, and explicit exception flags.
-4. **Verification Criteria** — mandatory audit checks before posting journals or applying migrations.
+This repository provides a version-controlled catalog of **25 core deterministic prompts**, SQL auditing examples, financial reconciliation fixtures, and intercompany consolidation workpapers.
 
-## Repository Structure
+The framework focuses on three primary technical domains:
+
+| Domain | Scope |
+|---|---|
+| Backend Engineering | Code analysis, architecture reviews, debugging, API validation, and security assessment |
+| SQL & Database Auditing | MariaDB/MySQL queries, ledger reconciliation, data integrity, and anomaly identification |
+| Financial Consolidation | Trial balance analysis, intercompany reconciliation, elimination workpapers, and exception reporting |
+
+Unlike generic prompt collections, this handbook introduces explicit input contracts, deterministic output requirements, and verification gates.
+
+Its objective is to make AI-assisted technical work more consistent, explainable, reviewable, and suitable for controlled engineering environments.
+
+## 02. Core Objectives
+
+The framework is built around four fundamental principles.
+
+**1. Explicit Role & System Context**
+
+Every prompt defines its operational role, technical environment, scope, and constraints.
+
+**2. Structured Input Contracts**
+
+Inputs must be clearly defined, bounded, and sanitized before being processed.
+
+**3. Deterministic Output Requirements**
+
+Outputs must follow predefined formats, including:
+
+- Structured Markdown reports.
+- JSON objects and schema validation.
+- SQL queries and reconciliation tables.
+- Unified code diffs.
+- Explicit exceptions and risk classifications.
+
+**4. Independent Verification Gates**
+
+Generated results must undergo technical or human verification before being used in operational workflows.
+
+## 03. Deterministic Prompt Architecture
+
+Each prompt follows a standardized four-layer contract.
+
+```text
++--------------------------------------------------+
+|           DETERMINISTIC PROMPT FRAMEWORK         |
++--------------------------------------------------+
+|                                                  |
+|  01. CONTEXT                                     |
+|      Role, scope, environment, constraints        |
+|                     |                            |
+|                     v                            |
+|  02. INPUT                                       |
+|      Structured data, DDL, logs, source code      |
+|                     |                            |
+|                     v                            |
+|  03. OUTPUT                                      |
+|      JSON, SQL, Markdown, reports, diffs          |
+|                     |                            |
+|                     v                            |
+|  04. VERIFICATION                                |
+|      Validation, exceptions, human approval       |
+|                                                  |
++--------------------------------------------------+
+```
+
+### Architecture Components
+
+| Component | Responsibility |
+|---|---|
+| Context Layer | Establishes role, domain, runtime, and boundaries |
+| Input Layer | Defines accepted data and input restrictions |
+| Output Layer | Enforces predictable output formats |
+| Verification Layer | Defines validation rules and approval requirements |
+
+## 04. Repository Structure
 
 ```text
 deterministic-prompt-audit-handbook/
+│
 ├── README.md
 ├── LICENSE
 ├── CITATION.cff
+│
 ├── paper/
 │   └── methodology.md
+│
 ├── prompts/
 │   ├── backend.json
 │   ├── sql-auditing.json
 │   └── financial-close.json
+│
 ├── examples/
 │   ├── ledger-reconciliation/
 │   │   ├── query.sql
 │   │   └── sample-output.md
+│   │
 │   └── intercompany-elim/
 │       └── workpaper.md
+│
 ├── schemas/
 │   └── prompt.schema.json
+│
 └── .github/
     └── workflows/
         └── validate.yml
-Quick Validation (WSL / Local)
-Bash
+```
+
+## 05. Prompt Catalog
+
+The repository organizes its 25 core prompts into three technical categories.
+
+### Backend Engineering
+
+Focuses on backend development, architecture, code quality, debugging, and security reviews.
+
+Reference: [`prompts/backend.json`](prompts/backend.json)
+
+### SQL & Database Auditing
+
+Focuses on SQL query analysis, database integrity, MariaDB/MySQL auditing, and ledger reconciliation.
+
+Reference: [`prompts/sql-auditing.json`](prompts/sql-auditing.json)
+
+### Financial Close & Consolidation
+
+Focuses on financial reconciliation, trial balance analysis, intercompany transactions, and consolidation workpapers.
+
+Reference: [`prompts/financial-close.json`](prompts/financial-close.json)
+
+## 06. Quick Validation
+
+### Requirements
+
+- Python 3.12+
+- Git
+- A local clone of this repository
+
+### Run Validation
+
+Execute the following command from the repository root:
+
+```bash
 python3 - <<'PY'
-import json, glob
-for path in sorted(glob.glob("prompts/*.json")):
-    data = json.load(open(path, encoding="utf-8"))
-    assert isinstance(data, list) and len(data) > 0, f"Invalid catalog: {path}"
-    for item in data:
-        for key in ("id", "category", "title", "prompt", "output_rules"):
-            assert key in item and item[key], f"Missing {key} in {path}"
-print("All prompt catalogs validated successfully.")
+import json
+import glob
+import sys
+
+required = (
+    "id",
+    "category",
+    "title",
+    "prompt",
+    "output_rules",
+)
+
+files = sorted(glob.glob("prompts/*.json"))
+
+if not files:
+    sys.exit("ERROR: No prompt catalogs found.")
+
+for path in files:
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+
+    assert isinstance(data, list) and data, (
+        f"Invalid catalog: {path}"
+    )
+
+    for index, item in enumerate(data):
+        for key in required:
+            assert key in item and item[key], (
+                f"Missing {key} in {path}, item {index}"
+            )
+
+    print(f"[PASS] {path}: {len(data)} prompts")
+
+print("\nAll prompt catalogs validated successfully.")
 PY
-Safety & Governance
-Zero production secrets: All SQL fixtures and consolidation tables use synthetic data.
+```
 
-Human-in-the-loop: LLM outputs are audit aids, never automated posting or schema-drop authorities.
+<details>
+<summary><strong>Expected validation output</strong></summary>
 
-☕ Support the Project
+```text
+[PASS] prompts/backend.json: ...
+[PASS] prompts/sql-auditing.json: ...
+[PASS] prompts/financial-close.json: ...
+
+All prompt catalogs validated successfully.
+```
+
+</details>
+
+*The exact prompt counts depend on the current repository contents.*
+
+## 07. Research Methodology
+
+The handbook adopts a structured methodology for deterministic prompt engineering.
+
+The methodology addresses:
+
+- Prompt specification and scope definition.
+- Input normalization and sanitization.
+- Output schema enforcement.
+- SQL and financial reconciliation controls.
+- Exception handling and verification.
+- Human approval and operational limitations.
+
+Full research documentation:
+
+**[Read: Methodology — Deterministic Prompt Engineering for Technical Auditing](paper/methodology.md)**
+
+## 08. Security & Governance
+
+This repository follows a human-controlled approach to AI-assisted engineering.
+
+| Control | Implementation |
+|---|---|
+| Data Protection | Synthetic datasets and sanitized examples |
+| Credential Security | No production credentials or secrets |
+| SQL Safety | Review and staging validation before production |
+| Financial Integrity | Independent reconciliation and accounting review |
+| Human Oversight | Mandatory approval for consequential operations |
+| Auditability | Version-controlled prompts and documented outputs |
+
+### Critical Safety Principles
+
+- Never submit unredacted credentials, personal information, or confidential financial records to external LLM services.
+- Never execute generated SQL against production databases without independent review.
+- Never treat generated financial journals as automatically approved accounting entries.
+- Never authorize destructive migrations solely through AI-generated recommendations.
+- Validate query execution plans using `EXPLAIN` in an appropriate staging environment.
+
+**AI-generated outputs are decision-support artifacts, not autonomous operational authorities.**
+
+## 09. Continuous Integration
+
+The repository includes a GitHub Actions workflow for automated validation.
+
+Workflow reference:
+
+[`/.github/workflows/validate.yml`](.github/workflows/validate.yml)
+
+The validation process is designed to verify prompt catalog structure and required fields whenever repository changes are submitted.
+
+## 10. Contribution Guidelines
+
+Contributions are welcome from backend engineers, database administrators, security researchers, financial systems engineers, and AI workflow researchers.
+
+Suggested contribution areas:
+
+1. New deterministic prompt templates.
+2. Improved JSON schema validation.
+3. Additional MariaDB/MySQL auditing fixtures.
+4. Financial reconciliation examples.
+5. Security and governance improvements.
+6. Automated testing and CI enhancements.
+
+### Contribution Workflow
+
+```bash
+git clone https://github.com/kongali1720/deterministic-prompt-audit-handbook.git
+
+cd deterministic-prompt-audit-handbook
+
+git checkout -b feature/your-contribution
+
+# Make your changes
+
+git add .
+
+git commit -m "feat: improve deterministic prompt framework"
+
+git push origin feature/your-contribution
+```
+
+Submit a Pull Request for review.
+
+## 11. License & Citation
+
+This project is distributed under the MIT License.
+
+See [`LICENSE`](LICENSE) for the complete license terms.
+
+For academic and research references, consult [`CITATION.cff`](CITATION.cff).
+
+---
+
+## ☕ Support the Project
+
 If this project has helped your research, learning, or security operations, consider supporting its continued development.
 
-Your support helps sustain development, improve documentation,
-maintain existing projects, build new tools, and dedicate more time
-to open-source work.
+<div align="center">
 
-BUILD · SECURE · ANALYZE · INNOVATE
-KONGALI1720 — Open Source Ecosystem
+<a href="https://www.paypal.com/paypalme/bungtempong99">
+<img src="https://img.shields.io/badge/☕-Support_Development-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Support Development">
+</a>
 
-cat <<'EOF' > paper/methodology.md
+</div>
 
-Methodology: Deterministic Prompt Engineering for Technical Auditing
-1. Abstract
-Unstructured prompts produce inconsistent outputs in high-stakes engineering and financial close workflows. This paper defines a four-part contract—Context, Input, Output Schema, and Verification Gate—applied to backend security reviews, MariaDB/MySQL ledger auditing, and multi-entity consolidation.
+Your support helps sustain development, improve documentation, maintain existing projects, build new tools, and dedicate more time to open-source work.
 
-2. Prompt Anatomy
-Role & Scope: Specify exact runtime (e.g., Node.js 22, MariaDB 10.x) and forbidden assumptions.
+---
 
-Input Envelope: Provide bounded DDL, log snippets, or trial balance rows.
+<div align="center">
 
-Output Contract: Require prioritized tables, unified diffs, or balanced journal entries.
+### BUILD · SECURE · ANALYZE · INNOVATE
 
-Control Check: Force explicit exception flags and human sign-off notes.
+**KONGALI1720 — Open Source Ecosystem**
 
-3. Limitations & Risk Mitigation
-Always verify SQL execution plans (EXPLAIN) in staging before production.
-
-Never feed unredacted credentials, PII, or live financial ledgers to external LLMs.
-
-Treat intercompany elimination outputs as draft workpapers requiring accounting sign-off.
+<p align="center">
