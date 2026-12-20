@@ -722,3 +722,23 @@ security certification, financial assurance, or benchmark performance.
 
 Version v1.0.0 remains a release target and draft. This repository does not
 claim a published v1.0.0 release or completed independent external review.
+
+## Final Readiness & Release Governance
+
+The remaining internal readiness work is consolidated in:
+
+- [Final Readiness Plan — Phases 6–14](docs/release/FINAL-READINESS-PLAN.md)
+- [Release Evidence Ledger](docs/release/RELEASE-EVIDENCE-LEDGER.md)
+- [Independent Reviewer Quickstart](docs/review/REVIEWER-QUICKSTART.md)
+- [Repository Quality Gates](docs/quality/QUALITY-GATES.md)
+- [Release Readiness Checker](scripts/check_release_readiness.py)
+
+Run the structural readiness report:
+
+```bash
+python3 scripts/check_release_readiness.py
+python3 scripts/check_release_readiness.py --json
+```
+
+A pending independent review is not treated as complete. The checker
+does not authorize or publish v1.0.0.
