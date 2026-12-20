@@ -20,8 +20,8 @@
 
 ## Phase 3 - Research and Release
 
-- [ ] Add representative test fixtures for every prompt.
-- [ ] Publish a reproducible evaluation methodology.
+- [x] Add representative test fixtures for every prompt.
+- [x] Publish a reproducible evaluation methodology.
 - [ ] Review prompt quality with external contributors.
 - [ ] Prepare a versioned release after review.
 

@@ -657,3 +657,22 @@ Your support helps sustain development, improve documentation, maintain existing
 <p align="center">
   <img src="https://raw.githubusercontent.com/kongali1720/kongali1720/main/kongali1720-github-profile-banner.png" width="100%" alt="KONGALI1720 Cybersecurity and Engineering Banner">
 </p>
+
+
+## Evaluation
+
+This repository includes 25 synthetic evaluation fixtures covering all
+25 prompts across the backend, SQL auditing, and financial-close catalogs.
+
+The fixtures support structured human review. They are synthetic scenarios,
+not automated model benchmark results or claims of production accuracy.
+
+- [Evaluation fixtures](evaluations/README.md)
+- [Scoring rubric](docs/evaluation/SCORING-RUBRIC.md)
+- [Evaluation methodology](paper/evaluation-methodology.md)
+
+Validate the fixtures locally:
+
+```bash
+python3 scripts/validate_evaluations.py
+python3 -m unittest discover -s tests -v
