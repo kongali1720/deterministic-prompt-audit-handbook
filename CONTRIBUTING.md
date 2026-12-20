@@ -221,3 +221,15 @@ See `docs/release/RELEASE-CHECKLIST.md`.
 
 The existence of a version badge, branch, or local version string does not
 establish that a GitHub Release has been published.
+
+
+## Demonstrations and Community Feedback
+
+New demonstrations must use synthetic data and document assumptions,
+expected review dimensions, reproduction steps, and limitations.
+
+Research claims must include verifiable citations. Distinguish reproduced
+results, external research, and interpretation.
+
+Submit suggestions through GitHub Issues or Pull Requests. Do not include
+credentials, confidential information, or real personal data.
