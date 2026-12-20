@@ -1,0 +1,45 @@
+name: New deterministic prompt
+description: Propose a prompt catalog contribution.
+title: "[Prompt]: "
+labels: ["prompt-catalog", "enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - backend
+        - sql-auditing
+        - financial-close
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Prompt title
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case and problem
+    validations:
+      required: true
+  - type: textarea
+    id: instructions
+    attributes:
+      label: Proposed prompt instructions
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Output and verification requirements
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Assumptions, safety, and limitations
+    validations:
+      required: true

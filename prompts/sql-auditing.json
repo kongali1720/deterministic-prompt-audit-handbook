@@ -1,16 +1,58 @@
 [
-{
-"id": "SQL-01",
-"category": "sql-auditing",
-"title": "Execution Plan Analysis",
-"prompt": "Analyze EXPLAIN output on [MariaDB/MySQL] for [SQL query]. Identify full scans, filesort, and optimal composite indexes.",
-"output_rules": "Return bottleneck summary and CREATE INDEX DDL."
-},
-{
-"id": "SQL-02",
-"category": "sql-auditing",
-"title": "Ledger Reconciliation Query",
-"prompt": "Write SQL to reconcile debit, credit, and variance per period [YYYY-MM] between [header] and [detail] tables with anomaly flags.",
-"output_rules": "Return executable MariaDB SQL and exception triage steps."
-}
+  {
+    "id": "SQL-01",
+    "category": "sql-auditing",
+    "title": "Execution Plan Analysis",
+    "prompt": "Analyze EXPLAIN output on [MariaDB/MySQL] for [SQL query]. Identify full scans, filesort, and possible composite indexes.",
+    "output_rules": "Return bottleneck summary and proposed index DDL with tradeoffs."
+  },
+  {
+    "id": "SQL-02",
+    "category": "sql-auditing",
+    "title": "Ledger Reconciliation Query",
+    "prompt": "Write SQL to reconcile debit, credit, and variance per period [YYYY-MM] between [header] and [detail] tables with anomaly flags.",
+    "output_rules": "Return executable MariaDB SQL and exception triage steps."
+  },
+  {
+    "id": "SQL-03",
+    "category": "sql-auditing",
+    "title": "Duplicate Transaction Detection",
+    "prompt": "Analyze [table] for duplicate business keys, repeated transaction references, and potential idempotency failures.",
+    "output_rules": "Return detection SQL, duplicate classification, and safe remediation guidance."
+  },
+  {
+    "id": "SQL-04",
+    "category": "sql-auditing",
+    "title": "Referential Integrity Audit",
+    "prompt": "Inspect relationships between [parent] and [child] tables for orphan records, invalid references, and missing constraints.",
+    "output_rules": "Return diagnostic queries and a controlled remediation plan."
+  },
+  {
+    "id": "SQL-05",
+    "category": "sql-auditing",
+    "title": "Database Migration Safety",
+    "prompt": "Review migration [migration script] for locking, data loss, rollback limitations, compatibility, and operational risk.",
+    "output_rules": "Return risk assessment, preconditions, rollback strategy, and verification queries."
+  },
+  {
+    "id": "SQL-06",
+    "category": "sql-auditing",
+    "title": "Database Privilege Review",
+    "prompt": "Review database grants for [application role]. Identify excessive privileges, public access, and separation-of-duty violations.",
+    "output_rules": "Return least-privilege recommendations and proposed GRANT/REVOKE statements."
+  },
+  {
+    "id": "SQL-07",
+    "category": "sql-auditing",
+    "title": "Null, Date & Numeric Edge Cases",
+    "prompt": "Audit [SQL query] for NULL handling, timezone boundaries, decimal precision, rounding, and date-range inclusivity.",
+    "output_rules": "Return edge-case matrix and corrected SQL examples."
+  },
+  {
+    "id": "SQL-08",
+    "category": "sql-auditing",
+    "title": "Query Result Determinism",
+    "prompt": "Review [SQL query] for ambiguous ordering, nondeterministic aggregation, implicit conversions, and inconsistent pagination.",
+    "output_rules": "Return deterministic query alternatives and reproducibility tests."
+  }
 ]

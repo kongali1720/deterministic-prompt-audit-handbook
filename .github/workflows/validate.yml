@@ -1,28 +1,43 @@
 name: Validate Prompt Catalogs
 
 on:
-push:
-branches: [ main ]
-pull_request:
-branches: [ main ]
+  push:
+    branches:
+      - main
+      - "feat/**"
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-validate:
-runs-on: ubuntu-latest
-steps:
-- uses: actions/checkout@v4
-- uses: actions/setup-python@v5
-with:
-python-version: '3.12'
-- name: Validate JSON Catalogs
-run: |
-python3 - <<'PY'
-import json, glob
-for path in sorted(glob.glob("prompts/*.json")):
-data = json.load(open(path, encoding="utf-8"))
-assert isinstance(data, list) and len(data) > 0, f"Invalid catalog: {path}"
-for item in data:
-for key in ("id", "category", "title", "prompt", "output_rules"):
-assert key in item and item[key], f"Missing {key} in {path}"
-print("Validation passed.")
-PY
+  validate:
+    name: Schema and Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install development dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-dev.txt
+
+      - name: Validate prompt catalogs
+        run: python scripts/validate_catalogs.py
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
